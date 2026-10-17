@@ -6,7 +6,7 @@ A Krea2 text-to-image CONDITIONING encoder that processes a configurable solid-c
 
 - **Inputs:** Krea2 `CLIP`, `prompt`, and virtual-image/attention controls.
 - **Outputs:** `CONDITIONING`, `virtual_image_report` (`STRING`).
-- **Usage:** The CONDITIONING output connects to the regular positive-conditioning input. No diffusion `MODEL` socket is used.
+- **Usage:** The CONDITIONING output connects to the regular positive-conditioning input.
 
 ## Virtual-image configuration
 
