@@ -36,7 +36,7 @@ This text-to-image encoder sends the prompt through two native Qwen3-VL paths: o
 
 **Location:** `krea2_conditioning/` inside the Enhancer package.
 
-**Connect:** `Krea2 CLIP → Krea2 — Virtual Image Conditioning → CONDITIONING` to your normal guider/sampler. Keep the diffusion MODEL and LoRA connections unchanged. Unlike the separate Attention-Weighted Phrases node above, **this node has no MODEL input or output**. Install only one copy of this virtual-image node to avoid duplicate `Krea2EditConditioning` registrations.
+**Connect:** `Krea2 CLIP → Krea2 — Virtual Image Conditioning → CONDITIONING` to your normal guider/sampler. Keep the diffusion MODEL and LoRA connections unchanged. Unlike the separate Attention-Weighted Phrases node above.
 
 Type phrase weights in the same prompt, for example `a (red bicycle:1.5) beside a (blue wall:0.7)`. The encoder removes the weight annotations before rendering/encoding and applies phrase-specific attention bias to text keys through conditioning-scoped hooks. This remains separate from the virtual-image controls. A plain prompt needs no special syntax.
 
