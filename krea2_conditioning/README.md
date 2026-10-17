@@ -33,7 +33,3 @@ a cyclist in a (red jacket:1.6) on a (rainy street:0.7)
 ```
 
 Phrase weighting applies an additive `log(weight)` attention-score bias to the matching text keys in the joint diffusion attention pathway. It operates through conditioning-scoped hooks, independently of virtual-image controls and without modifying MODEL/LoRA routing.
-
-## Diagnostics and verification
-
-The `virtual_image_report` output details the selected RGB color, canvas dimensions, retained visual rows, layer ranges, and phrase-weight mapping. Synthetic CPU tests cover exact canvas dimensions, color channel values, virtual-token selection and phrase alignment. Quality and prompt adherence depend on the actual Krea2 checkpoint and sampler configuration.
